@@ -1,0 +1,255 @@
+{
+  "title": "Monitoraggio dei consumi energetici",
+  "description": "Controlla l’andamento mensile dei consumi degli edifici e consulta le letture raccolte.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "andamento-mensile",
+      "title": "Andamento mensile",
+      "description": "Riepilogo dei consumi per edificio e mese, con valori adatti a un grafico comparativo.",
+      "metrics": [
+        {
+          "label": "Consumo totale",
+          "value": "12.480 kWh"
+        },
+        {
+          "label": "Edifici monitorati",
+          "value": "6"
+        },
+        {
+          "label": "Media mensile",
+          "value": "2.080 kWh"
+        },
+        {
+          "label": "Variazione sul mese precedente",
+          "value": "−4,2%"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Mese",
+        "Consumo (kWh)",
+        "Variazione (%)"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "01/04/2025",
+          "2.180",
+          "−3,1"
+        ],
+        [
+          "Scuola Nubi",
+          "01/04/2025",
+          "1.940",
+          "−5,0"
+        ],
+        [
+          "Centro Vela",
+          "01/04/2025",
+          "2.460",
+          "−2,4"
+        ],
+        [
+          "Archivio Brina",
+          "01/04/2025",
+          "1.720",
+          "−6,2"
+        ],
+        [
+          "Officina Riva",
+          "01/04/2025",
+          "2.110",
+          "−1,8"
+        ],
+        [
+          "Sala Quarzo",
+          "01/04/2025",
+          "2.070",
+          "−6,7"
+        ],
+        [
+          "Palazzo Lumo",
+          "01/05/2025",
+          "2.110",
+          "−3,2"
+        ],
+        [
+          "Scuola Nubi",
+          "01/05/2025",
+          "1.843",
+          "−5,0"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Mese",
+        "Consumo (kWh)",
+        "Variazione (%)"
+      ]
+    },
+    {
+      "id": "letture-edifici",
+      "title": "Letture per edificio",
+      "description": "Dettaglio delle letture recenti raccolte nei diversi edifici, con unità di misura e periodo.",
+      "metrics": [
+        {
+          "label": "Letture registrate",
+          "value": "8"
+        },
+        {
+          "label": "Edifici inclusi",
+          "value": "6"
+        },
+        {
+          "label": "Letture verificate",
+          "value": "7"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Periodo",
+        "Lettura (kWh)",
+        "Esito verifica"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "Aprile 2025",
+          "2.180",
+          "Verificata"
+        ],
+        [
+          "Scuola Nubi",
+          "Aprile 2025",
+          "1.940",
+          "Verificata"
+        ],
+        [
+          "Centro Vela",
+          "Aprile 2025",
+          "2.460",
+          "Verificata"
+        ],
+        [
+          "Archivio Brina",
+          "Aprile 2025",
+          "1.720",
+          "Da verificare"
+        ],
+        [
+          "Officina Riva",
+          "Aprile 2025",
+          "2.110",
+          "Verificata"
+        ],
+        [
+          "Sala Quarzo",
+          "Aprile 2025",
+          "2.070",
+          "Verificata"
+        ],
+        [
+          "Palazzo Lumo",
+          "Maggio 2025",
+          "2.110",
+          "Verificata"
+        ],
+        [
+          "Scuola Nubi",
+          "Maggio 2025",
+          "1.843",
+          "Verificata"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Periodo",
+        "Lettura (kWh)",
+        "Esito verifica"
+      ]
+    },
+    {
+      "id": "dettaglio-consumi",
+      "title": "Dettaglio dei consumi",
+      "description": "Confronta le letture mensili dei singoli edifici e annota le rilevazioni utili al monitoraggio.",
+      "metrics": [
+        {
+          "label": "Consumo massimo rilevato",
+          "value": "2.460 kWh"
+        },
+        {
+          "label": "Consumo minimo rilevato",
+          "value": "1.720 kWh"
+        },
+        {
+          "label": "Periodi confrontati",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Mese",
+        "Consumo (kWh)",
+        "Nota"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "Aprile 2025",
+          "2.180",
+          "Consumo in lieve calo"
+        ],
+        [
+          "Scuola Nubi",
+          "Aprile 2025",
+          "1.940",
+          "Andamento regolare"
+        ],
+        [
+          "Centro Vela",
+          "Aprile 2025",
+          "2.460",
+          "Valore più alto del periodo"
+        ],
+        [
+          "Archivio Brina",
+          "Aprile 2025",
+          "1.720",
+          "Valore più basso del periodo"
+        ],
+        [
+          "Officina Riva",
+          "Aprile 2025",
+          "2.110",
+          "Andamento regolare"
+        ],
+        [
+          "Sala Quarzo",
+          "Aprile 2025",
+          "2.070",
+          "Consumo in calo"
+        ],
+        [
+          "Palazzo Lumo",
+          "Maggio 2025",
+          "2.110",
+          "Riduzione rispetto ad aprile"
+        ],
+        [
+          "Scuola Nubi",
+          "Maggio 2025",
+          "1.843",
+          "Riduzione rispetto ad aprile"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Mese",
+        "Consumo (kWh)",
+        "Nota"
+      ]
+    }
+  ],
+  "layout": "cruscotto"
+}
